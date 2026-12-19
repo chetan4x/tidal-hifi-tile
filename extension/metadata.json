@@ -5,5 +5,5 @@
   "shell-version": ["50"],
   "settings-schema": "org.gnome.shell.extensions.tidal-hifi-tile",
   "url": "https://github.com/chetan4x/tidal-hifi-tile",
-  "version-name": "1.0"
+  "version-name": "1.0.0"
 }
