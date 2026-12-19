@@ -206,10 +206,7 @@ class TidalTile extends St.Widget {
         this._ticker = new Clutter.Timeline({actor: this, duration: 1000, repeat_count: -1});
         this._ticker.connect('new-frame', () => this._tick());
 
-        this.connect('destroy', () => {
-            this._ticker.stop();
-            this._endScrub(false);
-        });
+        this.connect('destroy', () => this.shutdown());
         this.applyScale(1);
     }
 
@@ -271,6 +268,13 @@ class TidalTile extends St.Widget {
         this._playBtn.child.icon_size = px(20);
         this._playBtn.set_size(playBox, playBox);
         this._playBtn.style = `border-radius: ${playBox}px;`;
+    }
+
+    // Stop the progress animation and any scrub grab. Called before the tile
+    // leaves the stage, since a running timeline must not outlive it there.
+    shutdown() {
+        this._ticker?.stop();
+        this._endScrub(false);
     }
 
     // ---- Progress / scrubbing ----------------------------------------------
@@ -624,6 +628,7 @@ export default class TidalTileExtension extends Extension {
         this._signals = [];
 
         if (this._tile) {
+            this._tile.shutdown();
             Main.layoutManager.removeChrome(this._tile);
             this._tile.destroy();
         }
