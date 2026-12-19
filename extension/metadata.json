@@ -1,0 +1,9 @@
+{
+  "uuid": "tidal-hifi-tile@chetan4x.github.io",
+  "name": "TIDAL Hi-Fi Tile",
+  "description": "A now-playing tile on the desktop for TIDAL Hi-Fi. Shows album art, track, artist, audio quality and a live progress bar with scrubbing and playback controls. Hides behind windows like part of the desktop. Requires TIDAL Hi-Fi with its API enabled (Settings → Integrations).",
+  "shell-version": ["50"],
+  "settings-schema": "org.gnome.shell.extensions.tidal-hifi-tile",
+  "url": "https://github.com/chetan4x/tidal-hifi-tile",
+  "version-name": "1.0"
+}

@@ -1,0 +1,4 @@
+# Compiled settings schema (built by install.sh)
+extension/schemas/gschemas.compiled
+# Packed extension zips
+*.shell-extension.zip
