@@ -24,15 +24,31 @@ TIDAL Hi-Fi can be installed as a Snap, Flatpak, `.deb`, AppImage or from the AU
 
 ## Install
 
+### From a release (recommended)
+
+Download `tidal-hifi-tile@chetan4x.github.io.shell-extension.zip` from the [latest release](https://github.com/chetan4x/tidal-hifi-tile/releases/latest), then:
+
+```bash
+gnome-extensions install --force tidal-hifi-tile@chetan4x.github.io.shell-extension.zip
+```
+
+**Log out and back in**, then enable it:
+
+```bash
+gnome-extensions enable tidal-hifi-tile@chetan4x.github.io
+```
+
+You can also enable it from **Extension Manager**. GNOME Shell on Wayland only loads new extensions at login.
+
+### From source
+
 ```bash
 git clone https://github.com/chetan4x/tidal-hifi-tile.git
 cd tidal-hifi-tile
 ./install.sh
 ```
 
-Then **log out and back in**: GNOME Shell on Wayland only loads new extensions at login.
-
-To update, `git pull` and run `./install.sh` again, then log out and back in.
+Then log out and back in. To update, `git pull` and run `./install.sh` again, then log out and back in.
 
 ## Settings
 
